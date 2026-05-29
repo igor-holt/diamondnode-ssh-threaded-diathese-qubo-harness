@@ -1,0 +1,1 @@
+$(cat /tmp/c3_publish_harness/diathese_to_qubo.py)

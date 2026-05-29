@@ -1,0 +1,1 @@
+$(cat /tmp/c3_publish_harness/OPS_README.md)

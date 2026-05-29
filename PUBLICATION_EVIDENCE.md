@@ -1,0 +1,1 @@
+$(cat /tmp/c3_publish_harness/PUBLICATION_EVIDENCE.md)
